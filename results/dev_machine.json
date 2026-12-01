@@ -1,0 +1,18 @@
+{
+  "platform": "Windows-10-10.0.19045-SP0",
+  "python": "3.14.6",
+  "cpu_model": "Intel(R) Core(TM) i5-10210U CPU @ 1.60GHz",
+  "cpu_logical_cores": 8,
+  "cpu_physical_cores": 4,
+  "ram_gb": 8.1,
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "sklearn": "1.9.0",
+    "xgboost": "3.4.1",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.32.0",
+    "skl2onnx": "1.20.0",
+    "dpkt": "1.9.8"
+  }
+}
