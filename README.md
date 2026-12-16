@@ -103,7 +103,7 @@ Notebook 03 takes about 20 seconds with the settings above. The other notebooks 
 ## Limitations
 
 - The cross-day test set contains 189 attack flows, so differences of a few points in F1 are within noise.
-- One dataset (CIC-DDoS2019, collected in 2018) and one attack family in the test day.
+- One dataset (CIC-DDoS2019) and one attack family in the test day.
 - Timings come from a single laptop CPU. No embedded hardware (such as a Raspberry Pi) is evaluated.
 - The ONNX Runtime speedups compare against scikit-learn and XGBoost calls made one sample at a time, and mostly reflect Python call overhead.
 
