@@ -20,6 +20,10 @@ extract_cost.py                 PCAP parser and tiered flow-feature extractor us
 requirements.txt                exact package versions used
 results/                        result CSVs, tables, machine record (committed)
 figures/                        figures used in the paper (committed)
+paper/                          LaTeX source of the paper (main.tex, figures, PDF)
+models/                         exported ONNX models (committed)
+data/processed/                 cleaned data and splits from notebook 01 (committed)
+LICENSE                         MIT license
 ```
 
 The raw CIC-DDoS2019 data (data/CIC-DDoS2019/, data/pcap/) is not committed. The cleaned data (data/processed/) and the exported models (models/) are committed, so notebooks 02 to 07 can be run without re-running notebook 01.
