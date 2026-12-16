@@ -43,6 +43,20 @@ pip install -r requirements.txt
 
 Then open the notebooks with Jupyter and run them from the project root (the folder that contains `harness.py`).
 
+## Paper source
+
+The LaTeX source of the paper is in `paper/`:
+
+- `paper/main.tex` - the manuscript (IEEE conference format, `IEEEtran` class; references are in the file itself, so there is no separate .bib)
+- `paper/figures/` - the images used by the paper
+
+To compile, either upload the contents of `paper/` to a new Overleaf project (Overleaf compiles `main.tex` with pdfLaTeX by default), or run, from inside `paper/`:
+
+    pdflatex main.tex
+    pdflatex main.tex
+
+(run it twice so the cross-references resolve). This needs a LaTeX installation with the `IEEEtran` class (included in TeX Live and MiKTeX). The figure files in `paper/figures/` are copies of the figures produced by the notebooks in `figures/`, renamed for the paper.
+
 ## Data (not included; download it yourself)
 
 The CIC-DDoS2019 dataset is available from the Canadian Institute for Cybersecurity: https://www.unb.ca/cic/datasets/ddos-2019.html
