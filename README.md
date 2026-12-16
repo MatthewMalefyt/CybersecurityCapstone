@@ -22,7 +22,7 @@ results/                        result CSVs, tables, machine record (committed)
 figures/                        figures used in the paper (committed)
 ```
 
-`data/` and `models/` are created by the notebooks and are not committed (see `.gitignore`).
+The raw CIC-DDoS2019 data (data/CIC-DDoS2019/, data/pcap/) is not committed. The cleaned data (data/processed/) and the exported models (models/) are committed, so notebooks 02 to 07 can be run without re-running notebook 01.
 
 ## Tested platform
 
