@@ -1,0 +1,49 @@
+{
+  "attack_frac": 0.02,
+  "seeds": [
+    42,
+    1,
+    2,
+    3,
+    4
+  ],
+  "train_day": "01-12",
+  "test_day": "03-11",
+  "rows_loaded": 158510,
+  "label_counts_by_day": {
+    "01-12": {
+      "BENIGN": 5014,
+      "DrDoS_DNS": 101423,
+      "DrDoS_LDAP": 43600,
+      "Portmap": 0
+    },
+    "03-11": {
+      "BENIGN": 4734,
+      "DrDoS_DNS": 0,
+      "DrDoS_LDAP": 0,
+      "Portmap": 3739
+    }
+  },
+  "rows_dropped_inf_nan": 4385,
+  "rows_dropped_duplicates": 133614,
+  "constant_columns_dropped": [
+    "Bwd PSH Flags"
+  ],
+  "n_features": 58,
+  "rows_final": 20511,
+  "class_counts": {
+    "1": 11732,
+    "0": 8779
+  },
+  "random_split_sizes": {
+    "train": 14357,
+    "val": 3077,
+    "test": 3077
+  },
+  "day_split_sizes": {
+    "train": 13520,
+    "val": 2387,
+    "test": 4604
+  },
+  "day_test_attack_share": 0.04105125977410947
+}
